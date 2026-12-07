@@ -10,12 +10,11 @@ const translations = {
     languageLabel: "Cambiar entre español e inglés",
     themeToDark: "Oscuro", themeToLight: "Claro",
     themeToDarkLabel: "Cambiar a tema oscuro", themeToLightLabel: "Cambiar a tema claro",
-    projectFiltersAria: "Filtrar proyectos",
     socialLinksAria: "Enlaces sociales", backTopAria: "Volver arriba", closeModal: "Cerrar",
     menuOpen: "Abrir menú",
     menuClose: "Cerrar menú",
-    navWork: "Trabajo", navServices: "Servicios", navAbout: "Estudio", navFaq: "Preguntas frecuentes",
-    acquire: "Adquirir", seeWork: "Ver mi trabajo",
+    navProcess: "Proceso", navServices: "Servicios", navAbout: "Estudio", navFaq: "Preguntas frecuentes",
+    acquire: "Adquirir", seeWork: "Conocer el proceso",
     heroEyebrow: "Trabajo independiente de dos personas · Disponible para proyectos",
     heroTitle: "Páginas perfectas para tu negocio",
     heroTagline: "Ideas bien pensadas. Experiencias que perduran.",
@@ -23,12 +22,7 @@ const translations = {
     heroNote: "Atención personal, de la primera idea al último detalle",
     heroImageCaption: "Espacios digitales con propósito",
     heroBottomLeft: "Estrategia · Diseño · Desarrollo",
-    explore: "Explorar proyectos",
-    workEyebrow: "Una selección de proyectos",
-    workTitle: "Hecho para destacar",
-    workIntro: "Cada proyecto comienza con una buena pregunta y termina en una experiencia digital hecha para las personas.",
-    filterAll: "Todos", filterWeb: "Páginas web", filterOther: "Otras creaciones",
-    workFootnote: "Conceptos y proyectos de muestra · Tu proyecto podría ser el siguiente",
+    explore: "Ver cómo trabajamos",
     servicesEyebrow: "De la idea al lanzamiento",
     servicesTitle: "Lo que puedo crear",
     servicesIntro: "Soluciones digitales cuidadas, hechas a la medida de tus objetivos y las necesidades de tu negocio.",
@@ -97,18 +91,7 @@ const translations = {
     copyError: "No se pudo copiar. Selecciona y copia el correo manualmente.",
     elsewhere: "También puedes encontrarme",
     comingSoon: "Próximamente...",
-    responseTime: "Respondo en menos de 24 horas.",
-    projectOpen: "Ver proyecto", visitProject: "Visitar proyecto en vivo",
-    photoWeb: "(Foto de la Web)",
-    projectTypes: { web: "Página web", other: "Otra creación" },
-    projects: [
-      { title: "Proyecto 1", category: "web", description: "(Descripción)", detail: "(Descripción)" },
-      { title: "Proyecto 2", category: "web", description: "(Descripción)", detail: "(Descripción)" },
-      { title: "Proyecto 3", category: "other", description: "(Descripción)", detail: "(Descripción)" },
-      { title: "Proyecto 4", category: "web", description: "(Descripción)", detail: "(Descripción)" },
-      { title: "Proyecto 5", category: "other", description: "(Descripción)", detail: "(Descripción)" },
-      { title: "Proyecto 6", category: "web", description: "(Descripción)", detail: "(Descripción)" }
-    ]
+    responseTime: "Respondo en menos de 24 horas."
   },
   en: {
     metaTitle: "CERES — Digital design & development",
@@ -121,11 +104,10 @@ const translations = {
     languageLabel: "Switch between Spanish and English",
     themeToDark: "Dark", themeToLight: "Light",
     themeToDarkLabel: "Switch to dark theme", themeToLightLabel: "Switch to light theme",
-    projectFiltersAria: "Filter projects",
     socialLinksAria: "Social links", backTopAria: "Back to top", closeModal: "Close",
     menuOpen: "Open menu", menuClose: "Close menu",
-    navWork: "Work", navServices: "Services", navAbout: "Studio", navFaq: "FAQs",
-    acquire: "Get it", seeWork: "See my work",
+    navProcess: "Process", navServices: "Services", navAbout: "Studio", navFaq: "FAQs",
+    acquire: "Get it", seeWork: "How we work",
     heroEyebrow: "Independent digital studio · Open for projects",
     heroTitle: "Websites that open doors",
     heroTagline: "Thoughtful ideas. Experiences that last.",
@@ -133,12 +115,7 @@ const translations = {
     heroNote: "Personal attention, from the first idea to the final detail",
     heroImageCaption: "Digital spaces with purpose",
     heroBottomLeft: "Strategy · Design · Development",
-    explore: "Explore projects",
-    workEyebrow: "A selection of projects",
-    workTitle: "Made to stand out",
-    workIntro: "Every project starts with a good question and ends with a digital experience made for people.",
-    filterAll: "All", filterWeb: "Websites", filterOther: "Other creations",
-    workFootnote: "Sample concepts and projects · Yours could be next",
+    explore: "See how we work",
     servicesEyebrow: "From first idea to launch",
     servicesTitle: "What I can create",
     servicesIntro: "Thoughtful digital solutions, tailored to your goals and the needs of your business.",
@@ -207,18 +184,7 @@ const translations = {
     copyError: "Couldn't copy. Please select and copy the email manually.",
     elsewhere: "Find me elsewhere",
     comingSoon: "Coming soon...",
-    responseTime: "I reply within 24 hours.",
-    projectOpen: "View project", visitProject: "Visit live project",
-    photoWeb: "(Website Photo)",
-    projectTypes: { web: "Website", other: "Other creation" },
-    projects: [
-      { title: "Project 1", category: "web", description: "(Description)", detail: "(Description)" },
-      { title: "Project 2", category: "web", description: "(Description)", detail: "(Description)" },
-      { title: "Project 3", category: "other", description: "(Description)", detail: "(Description)" },
-      { title: "Project 4", category: "web", description: "(Description)", detail: "(Description)" },
-      { title: "Project 5", category: "other", description: "(Description)", detail: "(Description)" },
-      { title: "Project 6", category: "web", description: "(Description)", detail: "(Description)" }
-    ]
+    responseTime: "I reply within 24 hours."
   }
 };
 
@@ -308,40 +274,6 @@ function applyTranslations() {
   applyTheme();
 }
 
-function renderFilters() {
-  const filters = [
-    ["all", text("filterAll")],
-    ["web", text("filterWeb")],
-    ["other", text("filterOther")]
-  ];
-  document.getElementById("project-filters").innerHTML = filters.map(([filter, label]) =>
-    `<button class="filter-button" type="button" data-filter="${filter}" aria-pressed="${filter === "all"}">${label}</button>`
-  ).join("");
-  document.querySelectorAll("[data-filter]").forEach((button) => {
-    button.addEventListener("click", () => {
-      document.querySelectorAll("[data-filter]").forEach((item) => item.setAttribute("aria-pressed", String(item === button)));
-      renderProjects(button.dataset.filter);
-    });
-  });
-}
-
-function renderProjects(filter = "all") {
-  const projects = text("projects");
-  document.getElementById("project-grid").innerHTML = projects.map((project, index) => {
-    const type = text("projectTypes")[project.category];
-    return `<article class="project-card" ${filter !== "all" && filter !== project.category ? "hidden" : ""}>
-      <button class="project-open" type="button" data-project="${index}" aria-label="${text("projectOpen")}: ${project.title}">
-        <span class="project-image-wrap"><span class="project-overlay">${text("projectOpen")} ↗</span><span class="project-photo-label">${text("photoWeb")}</span></span>
-      </button>
-      <div class="project-meta"><span class="project-name">${project.title}</span><span class="project-type">${type}</span></div>
-      <p class="project-description">${project.description}</p>
-    </article>`;
-  }).join("");
-  document.querySelectorAll("[data-project]").forEach((button) => {
-    button.addEventListener("click", () => openProject(Number(button.dataset.project)));
-  });
-}
-
 function iconSvg(name) {
   const paths = {
     web: '<rect x="3" y="4" width="18" height="16" rx=".5"/><path d="M3 9h18M8 6.5h.01M11 6.5h.01M7 13h5M7 16h10"/>',
@@ -386,17 +318,11 @@ function renderFaqs() {
 
 function renderPage() {
   applyTranslations();
-  renderFilters();
-  renderProjects();
   renderServices();
   renderProcess();
   renderFaqs();
   document.getElementById("current-year").textContent = String(new Date().getFullYear());
   if (document.getElementById("contact-dialog").open) updateContactContent();
-  if (document.getElementById("project-dialog").open) {
-    const selected = document.getElementById("project-dialog").dataset.projectIndex;
-    if (selected !== undefined) fillProjectDialog(Number(selected));
-  }
 }
 
 function updateContactContent() {
@@ -423,29 +349,6 @@ function openGuide() {
   document.getElementById("guide-dialog").showModal();
   document.body.classList.add("dialog-open");
   document.querySelector("[data-close-guide]").focus();
-}
-
-function fillProjectDialog(index) {
-  const project = text("projects")[index];
-  if (!project) return;
-  const imagePlaceholder = document.getElementById("project-detail-image");
-  imagePlaceholder.setAttribute("aria-label", text("photoWeb"));
-  imagePlaceholder.textContent = text("photoWeb");
-  document.getElementById("project-detail-category").textContent = text("projectTypes")[project.category];
-  document.getElementById("project-title").textContent = project.title;
-  document.getElementById("project-detail-text").textContent = project.detail;
-  const liveLink = document.getElementById("project-live-link");
-  liveLink.hidden = true;
-}
-
-function openProject(index) {
-  lastFocusedElement = document.activeElement;
-  const dialog = document.getElementById("project-dialog");
-  dialog.dataset.projectIndex = String(index);
-  fillProjectDialog(index);
-  dialog.showModal();
-  document.body.classList.add("dialog-open");
-  document.querySelector("[data-close-project]").focus();
 }
 
 document.querySelectorAll("[data-lang-toggle]").forEach((button) => {
@@ -480,7 +383,6 @@ document.addEventListener("click", (event) => {
 });
 document.querySelectorAll("[data-close-dialog]").forEach((button) => button.addEventListener("click", () => document.getElementById("contact-dialog").close()));
 document.querySelectorAll("[data-close-guide]").forEach((button) => button.addEventListener("click", () => document.getElementById("guide-dialog").close()));
-document.querySelectorAll("[data-close-project]").forEach((button) => button.addEventListener("click", () => document.getElementById("project-dialog").close()));
 document.querySelectorAll("dialog").forEach((dialog) => {
   dialog.addEventListener("click", (event) => {
     if (event.target === dialog) dialog.close();

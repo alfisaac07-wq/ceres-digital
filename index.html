@@ -16,7 +16,6 @@
   <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
-  <data value="100 seconds"></data>
 </head>
 <body>
   <a class="skip-link" href="#main" data-i18n="skip"></a>
@@ -53,8 +52,31 @@
         </div>
         <p class="hero-note"><span class="note-mark"></span><span data-i18n="heroNote"></span></p>
       </div>
-      <div class="hero-visual">
-        <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1400&q=82" alt="" fetchpriority="high">
+      <div class="hero-visual hero-video-visual" id="hero-video-player">
+        <video class="hero-video" id="hero-video" preload="none" playsinline data-i18n-aria="heroVideoAria" aria-label="Video publicitario de CERES">
+          <source src="assets/ceres-ad.mp4" type="video/mp4">
+        </video>
+        <button class="hero-player-launch" id="hero-player-launch" type="button" data-i18n-aria="heroVideoPlayAria" aria-label="Reproducir el video publicitario de CERES">
+          <span class="hero-play-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 6.5 18 12l-9 5.5z"/></svg></span>
+          <span class="hero-play-label" data-i18n="heroVideoPlay">Reproducir anuncio</span>
+        </button>
+        <div class="hero-player-controls" id="hero-player-controls" hidden>
+          <button class="hero-player-control hero-player-toggle" id="hero-player-toggle" type="button" data-i18n-aria="heroVideoToggle" aria-label="Reproducir o pausar el video" aria-pressed="false">
+            <svg class="player-icon-play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5 19 12 8 18.5z"/></svg>
+            <svg class="player-icon-pause" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h3v12H8zM14 6h3v12h-3z"/></svg>
+          </button>
+          <span class="hero-player-time" id="hero-video-current-time">0:00</span>
+          <input class="hero-player-seek" id="hero-video-seek" type="range" min="0" max="100" step="0.1" value="0" data-i18n-aria="heroVideoSeek" aria-label="Progreso del video">
+          <span class="hero-player-time" id="hero-video-duration">0:00</span>
+          <button class="hero-player-control hero-player-mute" id="hero-player-mute" type="button" data-i18n-aria="heroVideoMute" aria-label="Alternar sonido del video" aria-pressed="false">
+            <svg class="player-icon-volume" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h4l5 4V6l-5 4H4zM16 9a5 5 0 0 1 0 6M18.5 6.5a9 9 0 0 1 0 11"/></svg>
+            <svg class="player-icon-muted" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h4l5 4V6l-5 4H4zM17 9l5 6M22 9l-5 6"/></svg>
+          </button>
+          <button class="hero-player-control" id="hero-player-fullscreen" type="button" data-i18n-aria="heroVideoFullscreen" aria-label="Ver en pantalla completa">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4M16 4h4v4M4 16v4h4M20 16v4h-4"/></svg>
+          </button>
+        </div>
+        <p class="hero-player-error" id="hero-player-error" data-i18n="heroVideoError" role="status" hidden></p>
         <div class="hero-image-caption"><span data-i18n="heroImageCaption"></span><span>01 — 04</span></div>
       </div>
       <div class="hero-bottom"><span data-i18n="heroBottomLeft"></span><a href="#work"><span data-i18n="explore"></span> ↓</a></div>

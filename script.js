@@ -7,19 +7,21 @@ const translations = {
     skip: "Saltar al contenido",
     logoHome: "CERES, inicio", primaryNav: "Navegación principal",
     quickLinksAria: "Enlaces rápidos",
-    languageLabel: "Seleccionar idioma", projectFiltersAria: "Filtrar proyectos",
+    languageLabel: "Cambiar entre español e inglés",
+    themeToDark: "Oscuro", themeToLight: "Claro",
+    themeToDarkLabel: "Cambiar a tema oscuro", themeToLightLabel: "Cambiar a tema claro",
+    projectFiltersAria: "Filtrar proyectos",
     socialLinksAria: "Enlaces sociales", backTopAria: "Volver arriba", closeModal: "Cerrar",
     menuOpen: "Abrir menú",
     menuClose: "Cerrar menú",
     navWork: "Trabajo", navServices: "Servicios", navAbout: "Estudio", navFaq: "Preguntas frecuentes",
     acquire: "Adquirir", seeWork: "Ver mi trabajo",
-    heroEyebrow: "Estudio digital independiente · Disponible para proyectos",
-    heroTitle: "Páginas que abren camino",
+    heroEyebrow: "Trabajo independiente de dos personas · Disponible para proyectos",
+    heroTitle: "Páginas perfectas para tu negocio",
     heroTagline: "Ideas bien pensadas. Experiencias que perduran.",
     heroDescription: "Diseño y desarrollo experiencias digitales a medida para marcas con algo que decir y ganas de crecer.",
     heroNote: "Atención personal, de la primera idea al último detalle",
     heroImageCaption: "Espacios digitales con propósito",
-    heroVideoAria: "Video publicitario de CERES",
     heroBottomLeft: "Estrategia · Diseño · Desarrollo",
     explore: "Explorar proyectos",
     workEyebrow: "Una selección de proyectos",
@@ -47,7 +49,7 @@ const translations = {
     aboutEyebrow: "Detrás de CERES",
     aboutTitle: "Diseño con intención",
     aboutQuote: "“La tecnología funciona mejor cuando se siente sencilla, humana y hecha para ti.”",
-    aboutBody: "CERES es el espacio independiente de un creador digital que disfruta convertir ideas en experiencias cuidadas. Trabajo de forma cercana, con curiosidad y una atención especial a lo que hace único a cada proyecto. Sin fórmulas prefabricadas: soluciones honestas, claras y hechas para durar.",
+    aboutBody: "CERES es el espacio independiente de dos creadores digitales que disfrutan convertir ideas en experiencias cuidadas. Trabajamos en equipo, con curiosidad y una atención especial a lo que hace único a cada proyecto. Trabajo de dos personas que quieren lo mejor en un futuro.",
     aboutLink: "Conoce cómo trabajo", aboutRole: "Creador digital",
     faqEyebrow: "Lo que quizá quieras saber",
     faqTitle: "Preguntas frecuentes",
@@ -62,6 +64,28 @@ const translations = {
     ctaEyebrow: "¿Tienes una idea en mente?",
     ctaTitle: "Hagámosla realidad",
     ctaBody: "Cuéntame qué te gustaría crear. Hablemos de tu próximo proyecto, sin compromiso.",
+    ctaButton: "Cuéntame tu proyecto",
+    guideButton: "Ver instrucciones para pedir una web",
+    guideEyebrow: "Guía rápida",
+    guideTitle: "Qué incluir en tu solicitud",
+    guideIntro: "No necesitas tenerlo todo decidido. Comparte lo que ya sabes y definimos juntos el alcance.",
+    guideIncludesTitle: "Qué suele incluir una web a medida",
+    guideIncludesBody: "Diseño y estructura personalizados, adaptación a celular y computadora, las secciones acordadas, integración del contenido que compartas y una revisión antes de publicar. El alcance exacto queda definido en la propuesta.",
+    guideTypeTitle: "Tipo de web y objetivo",
+    guideTypeBody: "Indica si buscas una web informativa, una tienda, un portafolio, una landing page u otra solución, y qué quieres que logre para tu negocio.",
+    guideSectionsTitle: "Secciones que necesitas",
+    guideSectionsBody: "Por ejemplo: Inicio, Sobre mí, Servicios o productos, Portafolio, Precios, Preguntas frecuentes y Contacto. Elige las que tengan sentido para tu proyecto.",
+    guideFeaturesTitle: "Funciones adicionales",
+    guideFeaturesBody: "Menciona si necesitas formularios, reservas, pagos en línea, inicio de sesión, buscador, filtros, varios idiomas, mapas o notificaciones.",
+    guideDatabaseTitle: "Datos y base de datos",
+    guideDatabaseBody: "Cuéntame si necesitas guardar clientes, citas, pedidos o inventario; si habrá cuentas de usuario o un panel para administrar esa información. Si no sabes si hace falta una base de datos, describe qué te gustaría automatizar.",
+    guideMaterialsTitle: "Diseño y materiales",
+    guideMaterialsBody: "Comparte tu logo, colores, textos, fotos y ejemplos de sitios que te gusten. Si aún no tienes todo, también podemos definirlo.",
+    guideLaunchTitle: "Publicación y detalles",
+    guideLaunchBody: "Dime si ya tienes dominio o hosting, si necesitas ayuda con eso y cuál es tu fecha ideal. También puedes compartir un presupuesto aproximado si ya lo tienes.",
+    guideExampleTitle: "Ejemplo de mensaje",
+    guideExample: "Hola, quiero una tienda para vender [tipo de productos]. Necesito Inicio, Catálogo, Sobre mí y Contacto. Me gustaría incluir carrito y pagos en línea, y guardar los pedidos en una base de datos con acceso de administrador. Ya tengo logo y fotos. Mi fecha ideal para publicarla es [fecha].",
+    guideNote: "Las funciones avanzadas, pagos, cuentas de usuario y bases de datos pueden requerir desarrollo adicional y afectar el costo y el plazo. Si algo no lo sabes todavía, lo definimos juntos en la propuesta.",
     footerLine: "Diseño digital con intención. Ideas claras, experiencias memorables.",
     rights: "Todos los derechos reservados.", backTop: "Volver arriba ↑",
     contactEyebrow: "El siguiente paso empieza aquí",
@@ -94,7 +118,10 @@ const translations = {
     skip: "Skip to content",
     logoHome: "CERES, home", primaryNav: "Main navigation",
     quickLinksAria: "Quick links",
-    languageLabel: "Select language", projectFiltersAria: "Filter projects",
+    languageLabel: "Switch between Spanish and English",
+    themeToDark: "Dark", themeToLight: "Light",
+    themeToDarkLabel: "Switch to dark theme", themeToLightLabel: "Switch to light theme",
+    projectFiltersAria: "Filter projects",
     socialLinksAria: "Social links", backTopAria: "Back to top", closeModal: "Close",
     menuOpen: "Open menu", menuClose: "Close menu",
     navWork: "Work", navServices: "Services", navAbout: "Studio", navFaq: "FAQs",
@@ -105,7 +132,6 @@ const translations = {
     heroDescription: "I design and build custom digital experiences for brands with something to say and room to grow.",
     heroNote: "Personal attention, from the first idea to the final detail",
     heroImageCaption: "Digital spaces with purpose",
-    heroVideoAria: "CERES promotional video",
     heroBottomLeft: "Strategy · Design · Development",
     explore: "Explore projects",
     workEyebrow: "A selection of projects",
@@ -148,6 +174,28 @@ const translations = {
     ctaEyebrow: "Have an idea in mind?",
     ctaTitle: "Let's make it real",
     ctaBody: "Tell me what you'd like to create. Let's talk about your next project, no pressure.",
+    ctaButton: "Tell me about your project",
+    guideButton: "View website request guide",
+    guideEyebrow: "Quick guide",
+    guideTitle: "What to include in your request",
+    guideIntro: "You don't need to have everything figured out. Share what you know and we'll define the scope together.",
+    guideIncludesTitle: "What a custom website typically includes",
+    guideIncludesBody: "Custom design and structure, mobile and desktop layouts, the agreed sections, integration of the content you provide, and a review before launch. The exact scope is defined in your proposal.",
+    guideTypeTitle: "Website type and goal",
+    guideTypeBody: "Say whether you need an informational site, online store, portfolio, landing page, or another solution, and what you want it to achieve for your business.",
+    guideSectionsTitle: "Sections you need",
+    guideSectionsBody: "For example: Home, About, Services or Products, Portfolio, Pricing, FAQs, and Contact. Choose the ones that make sense for your project.",
+    guideFeaturesTitle: "Additional features",
+    guideFeaturesBody: "Mention whether you need forms, bookings, online payments, sign-in, search, filters, multiple languages, maps, or notifications.",
+    guideDatabaseTitle: "Data and database",
+    guideDatabaseBody: "Tell me if you need to save customer details, appointments, orders, or inventory; whether users need accounts or an admin panel to manage that information. If you're unsure whether a database is needed, describe what you'd like to automate.",
+    guideMaterialsTitle: "Design and materials",
+    guideMaterialsBody: "Share your logo, colors, copy, photos, and examples of websites you like. If you don't have everything yet, we can work that out too.",
+    guideLaunchTitle: "Launch and practical details",
+    guideLaunchBody: "Let me know if you already have a domain or hosting, whether you'd like help with those, and your ideal launch date. You can also share an approximate budget if you have one.",
+    guideExampleTitle: "Example message",
+    guideExample: "Hi, I want an online store for [product type]. I need Home, Catalog, About, and Contact. I'd like a shopping cart and online payments, and to save orders in a database with admin access. I already have a logo and photos. My ideal launch date is [date].",
+    guideNote: "Advanced features, payments, user accounts, and databases may require additional development and affect cost and timing. If you're unsure about anything, we'll define it together in the proposal.",
     footerLine: "Digital design with intention. Clear ideas, memorable experiences.",
     rights: "All rights reserved.", backTop: "Back to top ↑",
     contactEyebrow: "The next step starts here",
@@ -176,7 +224,9 @@ const translations = {
 
 const EMAIL = "isaac.alf07s@gmail.com";
 const translationsInStorage = "ceres-language";
+const themePreferenceKey = "ceres-theme";
 let currentLanguage = getInitialLanguage();
+let currentTheme = getInitialTheme();
 let activeProduct = "";
 let lastFocusedElement = null;
 
@@ -188,6 +238,16 @@ function getInitialLanguage() {
     console.warn("Language preference could not be read from local storage.", error);
   }
   return navigator.language && navigator.language.toLowerCase().startsWith("en") ? "en" : "es";
+}
+
+function getInitialTheme() {
+  try {
+    const saved = localStorage.getItem(themePreferenceKey);
+    if (saved === "light" || saved === "dark") return saved;
+  } catch (error) {
+    console.warn("Theme preference could not be read from local storage.", error);
+  }
+  return "light";
 }
 
 function text(key) {
@@ -207,6 +267,28 @@ function setLanguage(language) {
   renderPage();
 }
 
+function setTheme(theme) {
+  if (theme !== "light" && theme !== "dark") return;
+  currentTheme = theme;
+  try {
+    localStorage.setItem(themePreferenceKey, theme);
+  } catch (error) {
+    console.warn("Theme preference could not be saved.", error);
+  }
+  applyTheme();
+}
+
+function applyTheme() {
+  document.documentElement.dataset.theme = currentTheme;
+  document.documentElement.style.colorScheme = currentTheme;
+  document.querySelector('meta[name="theme-color"]').content = currentTheme === "dark" ? "#080808" : "#ffffff";
+  document.querySelectorAll("[data-theme-toggle]").forEach((button) => {
+    const useDarkTheme = currentTheme === "light";
+    button.setAttribute("aria-label", text(useDarkTheme ? "themeToDarkLabel" : "themeToLightLabel"));
+    button.querySelector("[data-theme-label]").textContent = text(useDarkTheme ? "themeToDark" : "themeToLight");
+  });
+}
+
 function applyTranslations() {
   document.documentElement.lang = currentLanguage;
   document.title = text("metaTitle");
@@ -220,9 +302,10 @@ function applyTranslations() {
   document.querySelectorAll("[data-i18n-aria]").forEach((element) => {
     element.setAttribute("aria-label", text(element.dataset.i18nAria));
   });
-  document.querySelectorAll("[data-lang]").forEach((button) => {
-    button.setAttribute("aria-pressed", String(button.dataset.lang === currentLanguage));
+  document.querySelectorAll("[data-lang-toggle]").forEach((button) => {
+    button.setAttribute("aria-checked", String(currentLanguage === "en"));
   });
+  applyTheme();
 }
 
 function renderFilters() {
@@ -335,6 +418,13 @@ function openContact(product) {
   document.querySelector("[data-close-dialog]").focus();
 }
 
+function openGuide() {
+  lastFocusedElement = document.activeElement;
+  document.getElementById("guide-dialog").showModal();
+  document.body.classList.add("dialog-open");
+  document.querySelector("[data-close-guide]").focus();
+}
+
 function fillProjectDialog(index) {
   const project = text("projects")[index];
   if (!project) return;
@@ -358,7 +448,12 @@ function openProject(index) {
   document.querySelector("[data-close-project]").focus();
 }
 
-document.querySelectorAll("[data-lang]").forEach((button) => button.addEventListener("click", () => setLanguage(button.dataset.lang)));
+document.querySelectorAll("[data-lang-toggle]").forEach((button) => {
+  button.addEventListener("click", () => setLanguage(currentLanguage === "es" ? "en" : "es"));
+});
+document.querySelectorAll("[data-theme-toggle]").forEach((button) => {
+  button.addEventListener("click", () => setTheme(currentTheme === "light" ? "dark" : "light"));
+});
 let toastTimeoutId;
 document.querySelectorAll("[data-coming-soon]").forEach((button) => {
   button.addEventListener("click", () => {
@@ -375,10 +470,16 @@ document.querySelectorAll("[data-coming-soon]").forEach((button) => {
 });
 document.addEventListener("click", (event) => {
   if (!(event.target instanceof Element)) return;
+  const guideButton = event.target.closest("[data-open-guide]");
+  if (guideButton) {
+    openGuide();
+    return;
+  }
   const button = event.target.closest("[data-acquire]");
   if (button) openContact(button.dataset.product);
 });
 document.querySelectorAll("[data-close-dialog]").forEach((button) => button.addEventListener("click", () => document.getElementById("contact-dialog").close()));
+document.querySelectorAll("[data-close-guide]").forEach((button) => button.addEventListener("click", () => document.getElementById("guide-dialog").close()));
 document.querySelectorAll("[data-close-project]").forEach((button) => button.addEventListener("click", () => document.getElementById("project-dialog").close()));
 document.querySelectorAll("dialog").forEach((dialog) => {
   dialog.addEventListener("click", (event) => {

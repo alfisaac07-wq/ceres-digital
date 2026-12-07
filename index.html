@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#080808">
+  <meta name="theme-color" content="#ffffff">
   <meta name="description" content="CERES crea páginas web a medida y soluciones digitales que ayudan a crecer a tu negocio.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="CERES — Diseño y desarrollo digital">
@@ -25,16 +25,25 @@
       <span class="wordmark-text">CERES<span class="wordmark-period">.</span></span>
     </a>
     <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" data-i18n-aria="menuOpen" aria-label="Abrir menú"><span></span><span></span></button>
-    <div class="language-switch mobile-language" role="group" data-i18n-aria="languageLabel" aria-label="Seleccionar idioma">
-      <button type="button" data-lang="es" aria-pressed="true">ES</button><span aria-hidden="true">/</span><button type="button" data-lang="en" aria-pressed="false">EN</button>
+    <div class="language-switch mobile-language">
+      <button class="language-toggle" type="button" role="switch" data-lang-toggle data-i18n-aria="languageLabel" aria-label="Cambiar idioma, Español o Inglés" aria-checked="false">
+        <span class="language-option language-es" aria-hidden="true">ES</span><span class="language-option language-en" aria-hidden="true">EN</span><span class="language-knob" aria-hidden="true"></span>
+      </button>
     </div>
     <nav class="primary-nav" id="primary-nav" data-i18n-aria="primaryNav" aria-label="Navegación principal">
       <a href="#work" data-i18n="navWork"></a>
       <a href="#services" data-i18n="navServices"></a>
       <a href="#about" data-i18n="navAbout"></a>
-      <div class="language-switch" role="group" data-i18n-aria="languageLabel" aria-label="Seleccionar idioma">
-        <button type="button" data-lang="es" aria-pressed="true">ES</button><span aria-hidden="true">/</span><button type="button" data-lang="en" aria-pressed="false">EN</button>
+      <div class="language-switch">
+        <button class="language-toggle" type="button" role="switch" data-lang-toggle data-i18n-aria="languageLabel" aria-label="Cambiar idioma, Español o Inglés" aria-checked="false">
+          <span class="language-option language-es" aria-hidden="true">ES</span><span class="language-option language-en" aria-hidden="true">EN</span><span class="language-knob" aria-hidden="true"></span>
+        </button>
       </div>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Cambiar a tema oscuro">
+        <svg class="theme-toggle-icon theme-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.4A8.5 8.5 0 0 1 8.6 3.8 8.5 8.5 0 1 0 20.2 15.4Z"/></svg>
+        <svg class="theme-toggle-icon theme-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+        <span data-theme-label>Oscuro</span>
+      </button>
       <button class="button button-dark nav-acquire" type="button" data-acquire data-product="general"><span data-i18n="acquire"></span><span aria-hidden="true">↗</span></button>
     </nav>
   </header>
@@ -52,10 +61,8 @@
         </div>
         <p class="hero-note"><span class="note-mark"></span><span data-i18n="heroNote"></span></p>
       </div>
-      <div class="hero-visual hero-video-visual">
-        <video class="hero-video" controls preload="none" playsinline poster="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1400&q=82" data-i18n-aria="heroVideoAria" aria-label="Video publicitario de CERES">
-          <source src="assets/ceres-ad.mp4" type="video/mp4">
-        </video>
+      <div class="hero-visual">
+        <img src="assets/code1.png" alt="" fetchpriority="high">
         <div class="hero-image-caption"><span data-i18n="heroImageCaption"></span><span>01 — 04</span></div>
       </div>
       <div class="hero-bottom"><span data-i18n="heroBottomLeft"></span><a href="#work"><span data-i18n="explore"></span> ↓</a></div>
@@ -114,7 +121,10 @@
         <p class="eyebrow" data-i18n="ctaEyebrow"></p>
         <h2 class="section-title"><span data-i18n="ctaTitle"></span><span class="gold-period">.</span></h2>
         <p data-i18n="ctaBody"></p>
-        <button class="button button-light" type="button" data-acquire data-product="general"><span data-i18n="acquire"></span><span aria-hidden="true">↗</span></button>
+        <div class="cta-actions">
+          <button class="button button-outline cta-guide-button" type="button" data-open-guide><span data-i18n="guideButton"></span><span aria-hidden="true">↗</span></button>
+          <button class="button button-light" type="button" data-acquire data-product="general"><span data-i18n="ctaButton"></span><span aria-hidden="true">↗</span></button>
+        </div>
       </div>
       <span class="cta-mark" aria-hidden="true">C</span>
     </section>
@@ -137,7 +147,11 @@
     </div>
     <div class="footer-bottom section-wrap">
       <span>© <span id="current-year"></span> CERES. <span data-i18n="rights"></span></span>
-      <div class="footer-language language-switch" role="group" data-i18n-aria="languageLabel" aria-label="Seleccionar idioma"><button type="button" data-lang="es" aria-pressed="true">ES</button><span aria-hidden="true">/</span><button type="button" data-lang="en" aria-pressed="false">EN</button></div>
+      <div class="footer-language language-switch">
+        <button class="language-toggle" type="button" role="switch" data-lang-toggle data-i18n-aria="languageLabel" aria-label="Cambiar idioma, Español o Inglés" aria-checked="false">
+          <span class="language-option language-es" aria-hidden="true">ES</span><span class="language-option language-en" aria-hidden="true">EN</span><span class="language-knob" aria-hidden="true"></span>
+        </button>
+      </div>
       <a href="#home" data-i18n="backTop"></a>
     </div>
   </footer>
@@ -158,6 +172,31 @@
       <button class="contact-social-button" type="button" data-coming-soon><span class="social-icon" aria-hidden="true">TT</span><span class="social-name">TikTok</span></button>
     </div></div>
     <p class="response-note"><span class="note-mark"></span><span data-i18n="responseTime"></span></p>
+  </dialog>
+
+  <dialog class="guide-dialog" id="guide-dialog" aria-labelledby="guide-title" aria-describedby="guide-intro">
+    <button class="dialog-close" type="button" data-close-guide data-i18n-aria="closeModal" aria-label="Cerrar">×</button>
+    <p class="eyebrow" data-i18n="guideEyebrow"></p>
+    <h2 id="guide-title" class="dialog-title" data-i18n="guideTitle"></h2>
+    <p class="dialog-intro" id="guide-intro" data-i18n="guideIntro"></p>
+    <section class="guide-includes">
+      <h3 data-i18n="guideIncludesTitle"></h3>
+      <p data-i18n="guideIncludesBody"></p>
+    </section>
+    <ol class="guide-list">
+      <li class="guide-item"><span class="guide-number" aria-hidden="true">01</span><div><h3 data-i18n="guideTypeTitle"></h3><p data-i18n="guideTypeBody"></p></div></li>
+      <li class="guide-item"><span class="guide-number" aria-hidden="true">02</span><div><h3 data-i18n="guideSectionsTitle"></h3><p data-i18n="guideSectionsBody"></p></div></li>
+      <li class="guide-item"><span class="guide-number" aria-hidden="true">03</span><div><h3 data-i18n="guideFeaturesTitle"></h3><p data-i18n="guideFeaturesBody"></p></div></li>
+      <li class="guide-item"><span class="guide-number" aria-hidden="true">04</span><div><h3 data-i18n="guideDatabaseTitle"></h3><p data-i18n="guideDatabaseBody"></p></div></li>
+      <li class="guide-item"><span class="guide-number" aria-hidden="true">05</span><div><h3 data-i18n="guideMaterialsTitle"></h3><p data-i18n="guideMaterialsBody"></p></div></li>
+      <li class="guide-item"><span class="guide-number" aria-hidden="true">06</span><div><h3 data-i18n="guideLaunchTitle"></h3><p data-i18n="guideLaunchBody"></p></div></li>
+    </ol>
+    <section class="guide-example">
+      <h3 data-i18n="guideExampleTitle"></h3>
+      <p class="guide-example-text" data-i18n="guideExample"></p>
+      <p class="guide-note" data-i18n="guideNote"></p>
+    </section>
+    <button class="button button-dark guide-contact-button" type="button" data-acquire data-product="general"><span data-i18n="ctaButton"></span><span aria-hidden="true">↗</span></button>
   </dialog>
 
   <dialog class="project-dialog" id="project-dialog" aria-labelledby="project-title">

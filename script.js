@@ -19,16 +19,6 @@ const translations = {
     heroDescription: "Diseño y desarrollo experiencias digitales a medida para marcas con algo que decir y ganas de crecer.",
     heroNote: "Atención personal, de la primera idea al último detalle",
     heroImageCaption: "Espacios digitales con propósito",
-    heroVideoAria: "Video publicitario de CERES",
-    heroVideoPlay: "Reproducir anuncio",
-    heroVideoPlayAria: "Reproducir el video publicitario de CERES",
-    heroVideoToggle: "Reproducir o pausar el video",
-    heroVideoSeek: "Progreso del video",
-    heroVideoMute: "Alternar sonido del video",
-    heroVideoFullscreen: "Ver en pantalla completa",
-    heroVideoLoading: "Cargando anuncio...",
-    heroVideoError: "No se pudo cargar el video. Comprueba que el archivo esté publicado e inténtalo de nuevo.",
-    heroVideoFullscreenError: "No se pudo abrir la pantalla completa.",
     heroBottomLeft: "Estrategia · Diseño · Desarrollo",
     explore: "Explorar proyectos",
     workEyebrow: "Una selección de proyectos",
@@ -114,16 +104,6 @@ const translations = {
     heroDescription: "I design and build custom digital experiences for brands with something to say and room to grow.",
     heroNote: "Personal attention, from the first idea to the final detail",
     heroImageCaption: "Digital spaces with purpose",
-    heroVideoAria: "CERES promotional video",
-    heroVideoPlay: "Play the ad",
-    heroVideoPlayAria: "Play the CERES promotional video",
-    heroVideoToggle: "Play or pause video",
-    heroVideoSeek: "Video progress",
-    heroVideoMute: "Toggle video sound",
-    heroVideoFullscreen: "View fullscreen",
-    heroVideoLoading: "Loading video...",
-    heroVideoError: "The video couldn't load. Check that the file is published and try again.",
-    heroVideoFullscreenError: "Couldn't open fullscreen mode.",
     heroBottomLeft: "Strategy · Design · Development",
     explore: "Explore projects",
     workEyebrow: "A selection of projects",
@@ -375,117 +355,6 @@ function openProject(index) {
   document.body.classList.add("dialog-open");
   document.querySelector("[data-close-project]").focus();
 }
-
-const heroVideo = document.getElementById("hero-video");
-const heroPlayer = document.getElementById("hero-video-player");
-const heroPlayerLaunch = document.getElementById("hero-player-launch");
-const heroPlayerControls = document.getElementById("hero-player-controls");
-const heroPlayerToggle = document.getElementById("hero-player-toggle");
-const heroPlayerMute = document.getElementById("hero-player-mute");
-const heroPlayerFullscreen = document.getElementById("hero-player-fullscreen");
-const heroPlayerSeek = document.getElementById("hero-video-seek");
-const heroPlayerError = document.getElementById("hero-player-error");
-const heroPlayerLaunchLabel = heroPlayerLaunch.querySelector(".hero-play-label");
-
-function formatHeroVideoTime(seconds) {
-  const totalSeconds = Number.isFinite(seconds) ? Math.floor(Math.max(0, seconds)) : 0;
-  return `${Math.floor(totalSeconds / 60)}:${String(totalSeconds % 60).padStart(2, "0")}`;
-}
-
-function updateHeroPlayerState() {
-  const isPlaying = !heroVideo.paused && !heroVideo.ended;
-  heroPlayerToggle.setAttribute("aria-pressed", String(isPlaying));
-  heroPlayerLaunch.setAttribute("aria-hidden", String(isPlaying));
-  heroPlayerLaunch.tabIndex = isPlaying ? -1 : 0;
-  heroPlayerMute.setAttribute("aria-pressed", String(heroVideo.muted));
-}
-
-function updateHeroPlayerProgress() {
-  const duration = Number.isFinite(heroVideo.duration) ? heroVideo.duration : 0;
-  const currentTime = Number.isFinite(heroVideo.currentTime) ? heroVideo.currentTime : 0;
-  const progress = duration ? (currentTime / duration) * 100 : 0;
-  document.getElementById("hero-video-current-time").textContent = formatHeroVideoTime(currentTime);
-  document.getElementById("hero-video-duration").textContent = formatHeroVideoTime(duration);
-  heroPlayerSeek.value = String(progress);
-  heroPlayerSeek.style.setProperty("--progress", `${progress}%`);
-  heroPlayerSeek.setAttribute("aria-valuetext", `${formatHeroVideoTime(currentTime)} / ${formatHeroVideoTime(duration)}`);
-}
-
-function showHeroPlayerError(messageKey, error) {
-  console.error("CERES hero video playback failed.", error);
-  heroPlayer.classList.remove("is-loading");
-  heroPlayerLaunch.disabled = false;
-  heroPlayerLaunchLabel.textContent = text("heroVideoPlay");
-  heroPlayerError.textContent = text(messageKey);
-  heroPlayerError.hidden = false;
-}
-
-function playHeroVideo() {
-  heroPlayerError.hidden = true;
-  if (heroVideo.error) heroVideo.load();
-  heroVideo.play().catch((error) => {
-    if (error.name === "AbortError") {
-      heroPlayer.classList.remove("is-loading");
-      heroPlayerLaunchLabel.textContent = text("heroVideoPlay");
-      return;
-    }
-    showHeroPlayerError("heroVideoError", error);
-  });
-}
-
-heroPlayerLaunch.addEventListener("click", playHeroVideo);
-heroPlayerToggle.addEventListener("click", () => {
-  if (heroVideo.paused) playHeroVideo();
-  else heroVideo.pause();
-});
-heroPlayerMute.addEventListener("click", () => {
-  heroVideo.muted = !heroVideo.muted;
-  updateHeroPlayerState();
-});
-heroPlayerSeek.addEventListener("input", () => {
-  if (Number.isFinite(heroVideo.duration)) {
-    heroVideo.currentTime = heroVideo.duration * (Number(heroPlayerSeek.value) / 100);
-    updateHeroPlayerProgress();
-  }
-});
-heroPlayerFullscreen.addEventListener("click", async () => {
-  try {
-    if (document.fullscreenElement) await document.exitFullscreen();
-    else await heroPlayer.requestFullscreen();
-  } catch (error) {
-    showHeroPlayerError("heroVideoFullscreenError", error);
-  }
-});
-if (typeof heroPlayer.requestFullscreen !== "function") heroPlayerFullscreen.hidden = true;
-heroVideo.addEventListener("loadstart", () => {
-  heroPlayer.classList.add("is-loading");
-  heroPlayerLaunchLabel.textContent = text("heroVideoLoading");
-});
-heroVideo.addEventListener("loadedmetadata", () => {
-  heroPlayerControls.hidden = false;
-  updateHeroPlayerProgress();
-});
-heroVideo.addEventListener("timeupdate", updateHeroPlayerProgress);
-heroVideo.addEventListener("durationchange", updateHeroPlayerProgress);
-heroVideo.addEventListener("playing", () => {
-  heroPlayer.classList.remove("is-loading");
-  heroPlayerLaunch.disabled = false;
-  heroPlayerError.hidden = true;
-  heroPlayerLaunchLabel.textContent = text("heroVideoPlay");
-  updateHeroPlayerState();
-});
-heroVideo.addEventListener("pause", updateHeroPlayerState);
-heroVideo.addEventListener("play", updateHeroPlayerState);
-heroVideo.addEventListener("ended", () => {
-  heroVideo.currentTime = 0;
-  updateHeroPlayerProgress();
-  updateHeroPlayerState();
-});
-heroVideo.addEventListener("error", () => {
-  if (heroVideo.currentSrc) showHeroPlayerError("heroVideoError", heroVideo.error);
-});
-updateHeroPlayerState();
-updateHeroPlayerProgress();
 
 document.querySelectorAll("[data-lang]").forEach((button) => button.addEventListener("click", () => setLanguage(button.dataset.lang)));
 let toastTimeoutId;

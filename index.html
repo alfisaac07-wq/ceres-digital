@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="description" content="CERES crea páginas web a medida y soluciones digitales que ayudan a crecer a tu negocio.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="CERES — Diseño y desarrollo digital">
+  <meta property="og:description" content="Páginas web a medida y creaciones digitales con intención.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=80">
+  <title>CERES — Diseño y desarrollo digital</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23080808'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia' font-size='42' fill='%23ffffff'%3EC%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip"></a>
+  <header class="site-header">
+    <a class="wordmark" href="#home" data-i18n-aria="logoHome" aria-label="CERES, inicio">
+      <img class="brand-mark" src="assets/ceres-mark.png" alt="" aria-hidden="true">
+      <span class="wordmark-text">CERES<span class="wordmark-period">.</span></span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" data-i18n-aria="menuOpen" aria-label="Abrir menú"><span></span><span></span></button>
+    <div class="language-switch mobile-language">
+      <button class="language-toggle" type="button" role="switch" data-lang-toggle data-i18n-aria="languageLabel" aria-label="Cambiar idioma, Español o Inglés" aria-checked="false">
+        <span class="language-option language-es" aria-hidden="true">ES</span><span class="language-option language-en" aria-hidden="true">EN</span><span class="language-knob" aria-hidden="true"></span>
+      </button>
+    </div>
+    <nav class="primary-nav" id="primary-nav" data-i18n-aria="primaryNav" aria-label="Navegación principal">
+      <a href="#work" data-i18n="navWork"></a>
+      <a href="#services" data-i18n="navServices"></a>
+      <a href="#about" data-i18n="navAbout"></a>
+      <div class="language-switch">
+        <button class="language-toggle" type="button" role="switch" data-lang-toggle data-i18n-aria="languageLabel" aria-label="Cambiar idioma, Español o Inglés" aria-checked="false">
+          <span class="language-option language-es" aria-hidden="true">ES</span><span class="language-option language-en" aria-hidden="true">EN</span><span class="language-knob" aria-hidden="true"></span>
+        </button>
+      </div>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Cambiar a tema oscuro">
+        <svg class="theme-toggle-icon theme-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.4A8.5 8.5 0 0 1 8.6 3.8 8.5 8.5 0 1 0 20.2 15.4Z"/></svg>
+        <svg class="theme-toggle-icon theme-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"/></svg>
+        <span data-theme-label>Oscuro</span>
+      </button>
+      <button class="button button-dark nav-acquire" type="button" data-acquire data-product="general"><span data-i18n="acquire"></span><span aria-hidden="true">↗</span></button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero section-wrap" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="heroEyebrow"></p>
+        <h1 class="display-title"><span data-i18n="heroTitle"></span><span class="gold-period">.</span></h1>
+        <p class="hero-tagline" data-i18n="heroTagline"></p>
+        <p class="hero-description" data-i18n="heroDescription"></p>
+        <div class="hero-actions">
+          <button class="button button-dark" type="button" data-acquire data-product="general"><span data-i18n="acquire"></span><span aria-hidden="true">↗</span></button>
+          <a class="button button-outline" href="#work"><span data-i18n="seeWork"></span><span aria-hidden="true">↓</span></a>
+        </div>
+        <p class="hero-note"><span class="note-mark"></span><span data-i18n="heroNote"></span></p>
+      </div>
+      <div class="hero-visual">
+        <img src="assets/code1.png" alt="" fetchpriority="high">
+        <div class="hero-image-caption"><span data-i18n="heroImageCaption"></span><span>01 — 04</span></div>
+      </div>
+      <div class="hero-bottom"><span data-i18n="heroBottomLeft"></span><a href="#work"><span data-i18n="explore"></span> ↓</a></div>
+    </section>
+
+    <section class="work-section section-wrap section-pad" id="work">
+      <div class="section-heading reveal">
+        <div><p class="eyebrow" data-i18n="workEyebrow"></p><h2 class="section-title"><span data-i18n="workTitle"></span><span class="gold-period">.</span></h2></div>
+        <p class="section-intro" data-i18n="workIntro"></p>
+      </div>
+      <div class="filter-row" role="group" data-i18n-aria="projectFiltersAria" aria-label="Filtrar proyectos" id="project-filters"></div>
+      <div class="project-grid" id="project-grid"></div>
+      <div class="work-footer"><span data-i18n="workFootnote"></span><span>01 — 06</span></div>
+    </section>
+
+    <section class="services-section section-pad" id="services">
+      <div class="section-wrap">
+        <div class="section-heading reveal">
+          <div><p class="eyebrow" data-i18n="servicesEyebrow"></p><h2 class="section-title"><span data-i18n="servicesTitle"></span><span class="gold-period">.</span></h2></div>
+          <p class="section-intro" data-i18n="servicesIntro"></p>
+        </div>
+        <div class="service-grid" id="service-grid"></div>
+      </div>
+    </section>
+
+    <section class="process-section section-wrap section-pad" id="process">
+      <div class="section-heading reveal">
+        <div><p class="eyebrow" data-i18n="processEyebrow"></p><h2 class="section-title"><span data-i18n="processTitle"></span><span class="gold-period">.</span></h2></div>
+        <p class="section-intro" data-i18n="processIntro"></p>
+      </div>
+      <div class="process-track" id="process-track"></div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-image"><img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1200&q=80" alt="" loading="lazy"><span class="image-index">CERES / STUDIO</span></div>
+      <div class="about-copy">
+        <p class="eyebrow" data-i18n="aboutEyebrow"></p>
+        <h2 class="section-title"><span data-i18n="aboutTitle"></span><span class="gold-period">.</span></h2>
+        <p class="about-quote" data-i18n="aboutQuote"></p>
+        <p class="about-body" data-i18n="aboutBody"></p>
+        <a class="text-link" href="#process"><span data-i18n="aboutLink"></span><span aria-hidden="true">↓</span></a>
+        <div class="about-signature">CERES <span>—</span> <span data-i18n="aboutRole"></span></div>
+      </div>
+    </section>
+
+    <section class="faq-section section-wrap section-pad" id="faq">
+      <div class="section-heading reveal">
+        <div><p class="eyebrow" data-i18n="faqEyebrow"></p><h2 class="section-title"><span data-i18n="faqTitle"></span><span class="gold-period">.</span></h2></div>
+        <p class="section-intro" data-i18n="faqIntro"></p>
+      </div>
+      <div class="faq-list" id="faq-list"></div>
+    </section>
+
+    <section class="final-cta">
+      <div class="section-wrap final-cta-inner">
+        <p class="eyebrow" data-i18n="ctaEyebrow"></p>
+        <h2 class="section-title"><span data-i18n="ctaTitle"></span><span class="gold-period">.</span></h2>
+        <p data-i18n="ctaBody"></p>
+        <div class="cta-actions">
+          <button class="button button-outline cta-guide-button" type="button" data-open-guide><span data-i18n="guideButton"></span><span aria-hidden="true">↗</span></button>
+          <button class="button button-light" type="button" data-acquire data-product="general"><span data-i18n="ctaButton"></span><span aria-hidden="true">↗</span></button>
+        </div>
+      </div>
+      <span class="cta-mark" aria-hidden="true">C</span>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top section-wrap">
+      <a class="wordmark footer-wordmark" href="#home">CERES<span>.</span></a>
+      <p data-i18n="footerLine"></p>
+      <nav class="footer-quick-links" data-i18n-aria="quickLinksAria" aria-label="Enlaces rápidos">
+        <a href="#work" data-i18n="navWork"></a>
+        <a href="#services" data-i18n="navServices"></a>
+        <a href="#about" data-i18n="navAbout"></a>
+        <a href="#faq" data-i18n="navFaq"></a>
+      </nav>
+      <nav class="footer-links" data-i18n-aria="socialLinksAria" aria-label="Enlaces sociales">
+        <a href="https://www.instagram.com/ceres_digital/" target="_blank" rel="noreferrer">Instagram ↗</a>
+        <button class="footer-social-button" type="button" data-coming-soon>TikTok</button>
+      </nav>
+    </div>
+    <div class="footer-bottom section-wrap">
+      <span>© <span id="current-year"></span> CERES. <span data-i18n="rights"></span></span>
+      <div class="footer-language language-switch">
+        <button class="language-toggle" type="button" role="switch" data-lang-toggle data-i18n-aria="languageLabel" aria-label="Cambiar idioma, Español o Inglés" aria-checked="false">
+          <span class="language-option language-es" aria-hidden="true">ES</span><span class="language-option language-en" aria-hidden="true">EN</span><span class="language-knob" aria-hidden="true"></span>
+        </button>
+      </div>
+      <a href="#home" data-i18n="backTop"></a>
+    </div>
+  </footer>
+  <button class="back-to-top" id="back-to-top" type="button" data-i18n-aria="backTopAria" aria-label="Volver arriba">↑</button>
+  <div class="site-toast" id="site-toast" popover="manual" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <dialog class="contact-dialog" id="contact-dialog" aria-labelledby="contact-title">
+    <button class="dialog-close" type="button" data-close-dialog data-i18n-aria="closeModal" aria-label="Cerrar">×</button>
+    <p class="eyebrow" data-i18n="contactEyebrow"></p>
+    <h2 id="contact-title" class="dialog-title" data-i18n="contactTitle"></h2>
+    <p class="dialog-intro" id="contact-description"></p>
+    <div class="contact-email"><span class="email-label" data-i18n="emailLabel"></span><span class="email-address" id="contact-email">isaac.alf07s@gmail.com</span>
+      <div class="email-actions"><button class="button button-outline" id="copy-email" type="button"><span data-i18n="copy"></span><span aria-hidden="true">↗</span></button><a class="button button-dark" id="email-link" href="mailto:isaac.alf07s@gmail.com"><span data-i18n="sendEmail"></span><span aria-hidden="true">↗</span></a></div>
+      <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
+    </div>
+    <div class="social-block"><span class="email-label" data-i18n="elsewhere"></span><div class="contact-socials">
+      <a href="https://www.instagram.com/ceres_digital/" target="_blank" rel="noreferrer"><span class="social-icon" aria-hidden="true">IG</span><span class="social-name">Instagram</span><span class="social-handle">@ceres_digital ↗</span></a>
+      <button class="contact-social-button" type="button" data-coming-soon><span class="social-icon" aria-hidden="true">TT</span><span class="social-name">TikTok</span></button>
+    </div></div>
+    <p class="response-note"><span class="note-mark"></span><span data-i18n="responseTime"></span></p>
+  </dialog>
+
+  <dialog class="guide-dialog" id="guide-dialog" aria-labelledby="guide-title" aria-describedby="guide-intro">
+    <button class="dialog-close" type="button" data-close-guide data-i18n-aria="closeModal" aria-label="Cerrar">×</button>
+    <p class="eyebrow" data-i18n="guideEyebrow"></p>
+    <h2 id="guide-title" class="dialog-title" data-i18n="guideTitle"></h2>
+    <p class="dialog-intro" id="guide-intro" data-i18n="guideIntro"></p>
+    <section class="guide-includes">
+      <h3 data-i18n="guideIncludesTitle"></h3>
+      <p data-i18n="guideIncludesBody"></p>
+    </section>
+    <ol class="guide-list">
+      <li class="guide-item"><span class="guide-number" aria-hidden="true">01</span><div><h3 data-i18n="guideTypeTitle"></h3><p data-i18n="guideTypeBody"></p></div></li>
+      <li class="guide-item"><span class="guide-number" aria-hidden="true">02</span><div><h3 data-i18n="guideSectionsTitle"></h3><p data-i18n="guideSectionsBody"></p></div></li>
+      <li class="guide-item"><span class="guide-number" aria-hidden="true">03</span><div><h3 data-i18n="guideFeaturesTitle"></h3><p data-i18n="guideFeaturesBody"></p></div></li>
+      <li class="guide-item"><span class="guide-number" aria-hidden="true">04</span><div><h3 data-i18n="guideDatabaseTitle"></h3><p data-i18n="guideDatabaseBody"></p></div></li>
+      <li class="guide-item"><span class="guide-number" aria-hidden="true">05</span><div><h3 data-i18n="guideMaterialsTitle"></h3><p data-i18n="guideMaterialsBody"></p></div></li>
+      <li class="guide-item"><span class="guide-number" aria-hidden="true">06</span><div><h3 data-i18n="guideLaunchTitle"></h3><p data-i18n="guideLaunchBody"></p></div></li>
+    </ol>
+    <section class="guide-example">
+      <h3 data-i18n="guideExampleTitle"></h3>
+      <p class="guide-example-text" data-i18n="guideExample"></p>
+      <p class="guide-note" data-i18n="guideNote"></p>
+    </section>
+    <button class="button button-dark guide-contact-button" type="button" data-acquire data-product="general"><span data-i18n="ctaButton"></span><span aria-hidden="true">↗</span></button>
+  </dialog>
+
+  <dialog class="project-dialog" id="project-dialog" aria-labelledby="project-title">
+    <button class="dialog-close" type="button" data-close-project data-i18n-aria="closeModal" aria-label="Cerrar">×</button>
+    <div class="project-detail-image" id="project-detail-image" role="img"></div>
+    <div class="project-detail-copy"><p class="eyebrow" id="project-detail-category"></p><h2 id="project-title" class="dialog-title"></h2><p id="project-detail-text"></p>    <a id="project-live-link" class="text-link" href="#" target="_blank" rel="noreferrer" hidden><span data-i18n="visitProject"></span><span aria-hidden="true">↗</span></a></div>
+  </dialog>
+</body>
+</html>

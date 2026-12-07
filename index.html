@@ -16,7 +16,6 @@
   <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
   <script src="script.js" defer></script>
-  <data value="100 seconds"></data>
 </head>
 <body>
   <a class="skip-link" href="#main" data-i18n="skip"></a>
@@ -53,8 +52,10 @@
         </div>
         <p class="hero-note"><span class="note-mark"></span><span data-i18n="heroNote"></span></p>
       </div>
-      <div class="hero-visual">
-        <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1400&q=82" alt="" fetchpriority="high">
+      <div class="hero-visual hero-video-visual">
+        <video class="hero-video" controls preload="none" playsinline poster="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1400&q=82" data-i18n-aria="heroVideoAria" aria-label="Video publicitario de CERES">
+          <source src="assets/ceres-ad.mp4" type="video/mp4">
+        </video>
         <div class="hero-image-caption"><span data-i18n="heroImageCaption"></span><span>01 — 04</span></div>
       </div>
       <div class="hero-bottom"><span data-i18n="heroBottomLeft"></span><a href="#work"><span data-i18n="explore"></span> ↓</a></div>

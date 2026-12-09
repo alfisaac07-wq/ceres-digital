@@ -41,7 +41,6 @@ const translations = {
       { title: "Entrega", desc: "Lanzamos el proyecto, revisamos los detalles y te explicamos cómo seguir." }
     ],
     aboutEyebrow: "Detrás de CERES",
-    aboutImageLabel: "CERES / ESTUDIO",
     aboutTitle: "Diseño con intención",
     aboutQuote: "“La tecnología funciona mejor cuando se siente sencilla, humana y hecha para ti.”",
     aboutBody: "CERES es un estudio independiente dirigido por dos creadores digitales. Trabajamos juntos para convertir ideas en experiencias digitales cuidadas, con curiosidad y atención a lo que hace único a cada proyecto. Somos un equipo de dos personas comprometidas con crear soluciones digitales con visión de futuro.",
@@ -135,7 +134,6 @@ const translations = {
       { title: "Delivery", desc: "We launch your project, review the details and explain what comes next." }
     ],
     aboutEyebrow: "Behind CERES",
-    aboutImageLabel: "CERES / STUDIO",
     aboutTitle: "Design with purpose",
     aboutQuote: "“Technology works best when it feels simple, human and made for you.”",
     aboutBody: "CERES is an independent studio run by two digital creators. We work together to turn ideas into thoughtful digital experiences, bringing curiosity and care to what makes each project unique. As a team of two, we’re committed to creating digital solutions with the future in mind.",
